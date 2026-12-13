@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Бриз · Фитнес-клуб</title>
+<meta name="description" content="Тренажёрный зал, групповые занятия, айкидо для детей и массаж – в одном клубе у дома. Народу немного, очередей на тренажёры нет.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Фитнес-клуб в Люберцах, 116-й квартал – тренеры, а не пафос">
+<meta property="og:description" content="Тренажёрный зал, групповые занятия, айкидо для детей и массаж – в одном клубе у дома. Народу немного, очередей на тренажёры нет.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%23d42a2f%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;family=Wix+Madefor+Text:wght@400..700&amp;display=swap">
+<style>
+  /* stil: font-synthesis */ html { font-synthesis-weight: none; }
+:root { --c-canvas: #f3f6fa; --c-surface: #ffffff; --c-ink: #13223c; --c-ink-soft: #4f5d77; --c-accent: #d42a2f; --c-accent-ink: #ffffff; --c-accent-deep: #d42a2f; --f-display: "Dela Gothic One", "Arial Black", system-ui, sans-serif; --f-text: "Wix Madefor Text", "Segoe UI", system-ui, sans-serif; --h1k: 0.8; }
+</style>
+<link rel="stylesheet" href="style-prod.css">
+<style id="dovodka">
+  .s-bar { background: #1f4fa3; color: #fff; border-bottom: 3px solid #f5b800; }
+  .s-bar.is-scrolled { box-shadow: 0 2px 10px rgb(19 34 60 / .25); }
+  .s-bar .s-bar__brand, .s-bar .s-bar__tel { color: #fff; }
+  .s-bar__brand { display: inline-flex; align-items: center; gap: 10px; }
+  .s-bar__brand .sail { width: 38px; height: 38px; flex: none; }
+  .s-bar__brand span { display: grid; line-height: 1; }
+  .s-bar__brand small { font-family: var(--f-text); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; opacity: .85; margin-top: 4px; }
+  .s-bar .s-btn { background: var(--c-accent); color: var(--c-accent-ink); border-color: transparent; }
+  .s-eyebrow { color: #1f4fa3; }
+  .nobr { white-space: nowrap; }
+  /* первый блок: пелена над фото фасада прозрачнее (просьба Дианы 13.12) */
+  .s-hero__bg img { opacity: .62; filter: saturate(.95); }
+  .s-hero .s-lead { color: var(--c-ink); }
+  .s-hero__bg::after { background:
+      linear-gradient(90deg, color-mix(in srgb, var(--c-canvas) 78%, transparent) 0%, color-mix(in srgb, var(--c-canvas) 45%, transparent) 48%, transparent 75%),
+      linear-gradient(180deg, transparent 55%, var(--c-canvas) 97%); }
+  @media (max-width: 760px) {
+    .s-hero__bg::after { background: linear-gradient(180deg, color-mix(in srgb, var(--c-canvas) 55%, transparent), color-mix(in srgb, var(--c-canvas) 70%, transparent) 60%, var(--c-canvas) 97%); }
+  }
+  .klub { display: grid; grid-template-columns: minmax(220px, 300px) 1fr; gap: 28px; align-items: start; }
+  .klub__tabs { display: grid; gap: 8px; position: sticky; top: 90px; }
+  .klub__tabs button { font: inherit; font-weight: 600; text-align: left; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 10px 16px; border-radius: var(--r);
+    border: 1px solid var(--hair); background: var(--c-surface); color: var(--c-ink); cursor: pointer; transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+  .klub__tabs button span { font-family: var(--f-display); font-size: .8rem; color: var(--c-accent); }
+  .klub__tabs button[aria-selected="true"] { background: #1f4fa3; border-color: #1f4fa3; color: #fff; }
+  .klub__tabs button[aria-selected="true"] span { color: #f5b800; }
+  .klub__tabs button:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px; }
+  .klub__panel { display: grid; grid-template-columns: minmax(220px, 380px) 1fr; gap: 28px; align-items: start; padding: 20px; border-radius: calc(var(--r) + 6px); background: var(--c-surface); border: 1px solid var(--hair); box-shadow: var(--shadow); animation: klub-in .35s ease; }
+  .klub__panel[hidden] { display: none; }
+  @keyframes klub-in { from { opacity: 0; transform: translateY(8px); } }
+  .klub__fig { position: relative; margin: 0; aspect-ratio: 3 / 4; border-radius: var(--r); overflow: hidden; }
+  .klub__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .klub__fig figcaption { position: absolute; left: 10px; bottom: 10px; font-size: .78rem; padding: 4px 10px; border-radius: 99px; background: rgb(255 255 255 / .88); color: var(--c-ink); }
+  .klub__fig--waves { display: grid; place-items: end start; padding: 14px; background:
+      radial-gradient(120% 60% at 50% 120%, #9ec3ff 0 40%, transparent 41%),
+      repeating-radial-gradient(circle at 50% 140%, #1f4fa3 0 14px, #2a5fb8 14px 28px); }
+  .klub__fig--waves span { font-size: .8rem; color: #fff; background: rgb(19 34 60 / .55); padding: 4px 10px; border-radius: 99px; }
+  .klub__text { display: grid; gap: 12px; align-content: start; padding-top: 6px; }
+  .klub__text h3 { font-family: var(--f-display); font-size: clamp(1.4rem, 2.4vw, 2rem); line-height: 1.1; }
+  .klub__who { font-weight: 700; color: #1f4fa3; }
+  .klub__for { color: var(--c-ink-soft); }
+  .klub__text blockquote { margin: 4px 0 0; padding-left: 14px; border-left: 3px solid #f5b800; }
+  .klub__text cite { display: block; margin-top: 6px; font-style: normal; font-size: .85rem; color: var(--c-ink-soft); }
+  .klub__say { padding: 12px 14px; border-radius: var(--r); background: color-mix(in srgb, #1f4fa3 7%, var(--c-surface)); }
+  .klub__say span { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--c-ink-soft); }
+  .klub__say p { font-weight: 600; margin-top: 4px; }
+  .klub__text .s-btn { justify-self: start; }
+  .s-board__row { grid-template-columns: 1fr; }
+  .s-askprice { margin-top: 18px; padding: 14px 18px; border-radius: var(--r); border: 2px dashed color-mix(in srgb, var(--c-accent) 55%, transparent); color: var(--c-ink-soft); max-width: 52em; }
+  .s-askprice b { color: var(--c-ink); }
+  @media (max-width: 760px) {
+    .klub { grid-template-columns: 1fr; gap: 14px; }
+    .klub__tabs { position: static; grid-auto-flow: column; grid-auto-columns: max-content; overflow-x: auto; padding-bottom: 6px; margin-inline: calc(var(--gut) * -1); padding-inline: var(--gut); scrollbar-width: none; }
+    .klub__tabs button { min-height: 44px; white-space: nowrap; }
+    .klub__panel { grid-template-columns: 1fr; padding: 14px; gap: 16px; }
+    .klub__fig { aspect-ratio: 4 / 3; }
+    .s-bar__brand .sail { width: 32px; height: 32px; }
+  }
+</style>
+</head>
+<body class="s-prod" id="top" data-wa="" data-tg="" data-max="">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><svg class="sail" viewBox="0 0 40 40" aria-hidden="true"><path d="M21 4 L21 30 L6 30 Z" fill="#f5b800"/><path d="M23 9 L23 30 L34 30 Z" fill="#d42a2f"/><path d="M4 33 Q12 29 20 33 T36 33" fill="none" stroke="#9ec3ff" stroke-width="2.4" stroke-linecap="round"/></svg><span>Бриз<small>фитнес-клуб</small></span></a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:+74955596607">+7 (495) 559-66-07</a>
+    <a class="s-btn s-btn--sm" href="#widget">Записаться</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Бриз · фитнес-клуб у метро «Жулебино»</p>
+      <h1>Фитнес-клуб в Люберцах, <span class="nobr">116-й квартал</span> – тренеры, а не пафос</h1>
+      <p class="s-lead">Тренажёрный зал, групповые занятия, айкидо для детей и массаж – в одном клубе у дома. Народу немного, очередей на тренажёры нет.</p>
+      <ul class="s-ticks"><li>740 м от метро «Жулебино»</li><li>Ежедневно с 10:00</li><li>Тренеры, к которым ходят годами</li></ul>
+      <p class="s-rating"><b>4,4</b> на Яндекс.Картах · 60 отзывов</p>
+      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Здание с вывеской «Фитнес клуб» и входом под козырьком «Бриз»" loading="lazy" decoding="async" style="object-position:50% 40%"></figure>
+    </div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-booking data-days="7" data-closed="" data-slots="10:00,11:00,12:00,13:00,14:00,15:00,16:00,17:00,18:00,19:00,20:00,21:00" data-message="Здравствуйте! Хочу записаться: {услуга}, {день} в {время}." onsubmit="return false">
+      <h2 class="s-widget__title">Выберите – и позвоните</h2>
+      <fieldset><legend>Услуга</legend>
+        <div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="svc" value="0" data-name="Тренажёрный зал" data-price="" data-from="" data-min="" checked><span>Тренажёрный зал</span><b></b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="1" data-name="Персональная тренировка" data-price="" data-from="" data-min=""><span>Персональная тренировка</span><b></b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="2" data-name="Групповое занятие" data-price="" data-from="" data-min=""><span>Групповое занятие</span><b></b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="3" data-name="Айкидо для ребёнка" data-price="" data-from="" data-min=""><span>Айкидо для ребёнка</span><b></b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="4" data-name="Массаж" data-price="" data-from="" data-min=""><span>Массаж</span><b></b></label></div>
+      </fieldset>
+      <fieldset><legend>День</legend><div class="s-chips" data-s-days></div></fieldset>
+      <fieldset><legend>Время</legend><div class="s-chips" data-s-times></div></fieldset>
+      <div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Скажите по телефону</span><p data-s-bubble></p></div>
+      <div class="s-send">
+        <a class="s-btn s-btn--wide" href="tel:+74955596607">Позвонить и записаться</a>
+        
+      </div>
+      
+    </form></div>
+    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Здание с вывеской «Фитнес клуб» и входом под козырьком «Бриз»" decoding="async" style="object-position:50% 40%" fetchpriority="high"></figure>
+  </section>
+  <section class="s-section s-reveal" id="klub">
+    <header class="s-section__head"><h2>Что есть в клубе</h2><p>Нажмите на зал или секцию: кто ведёт, для кого и что спросить по телефону.</p></header>
+    <div class="klub">
+      <div class="klub__tabs" role="tablist" aria-label="Зоны клуба">
+        <button type="button" role="tab" id="klub-t-zal" aria-controls="klub-zal" aria-selected="true"><span>01</span>Тренажёрный зал</button>
+        <button type="button" role="tab" id="klub-t-gruppy" aria-controls="klub-gruppy" aria-selected="false" tabindex="-1"><span>02</span>Групповые занятия</button>
+        <button type="button" role="tab" id="klub-t-deti" aria-controls="klub-deti" aria-selected="false" tabindex="-1"><span>03</span>Айкидо и каратэ для детей</button>
+        <button type="button" role="tab" id="klub-t-massazh" aria-controls="klub-massazh" aria-selected="false" tabindex="-1"><span>04</span>Массаж</button>
+        <button type="button" role="tab" id="klub-t-basseyn" aria-controls="klub-basseyn" aria-selected="false" tabindex="-1"><span>05</span>Бассейн и сауна</button>
+      </div>
+      <div class="klub__panel" role="tabpanel" id="klub-zal" aria-labelledby="klub-t-zal">
+        <figure class="klub__fig"><img src="assets/trenazher.webp" srcset="assets/trenazher-480.webp 480w, assets/trenazher.webp 900w" sizes="(max-width: 760px) 100vw, 380px" alt="" width="900" height="1200" decoding="async"><figcaption>Иллюстрация</figcaption></figure>
+        <div class="klub__text">
+          <h3>Тренажёрный зал</h3>
+          <p class="klub__who">Тренеры Андрей и Эльмира – в том числе персонально</p>
+          <p class="klub__for">Взрослым, кто хочет заниматься спокойно, без очередей на тренажёры</p>
+          <blockquote>«Зал не большой, но все необходимые тренажёры есть. Очень хороший и знающий своё дело тренер Андрей. Вежливый персонал.»<cite>Марина Потёмкина, 2 июня 2023 · отзыв на Яндекс Картах</cite></blockquote>
+          <div class="klub__say"><span>Скажите по телефону</span><p>«Хочу в тренажёрный зал, первый раз – можно с тренером?»</p></div>
+          <a class="s-btn" href="tel:+74955596607">Позвонить: +7 (495) 559-66-07</a>
+        </div>
+      </div>
+      <div class="klub__panel" role="tabpanel" id="klub-gruppy" aria-labelledby="klub-t-gruppy" hidden>
+        <figure class="klub__fig"><img src="assets/gruppa.webp" srcset="assets/gruppa-480.webp 480w, assets/gruppa.webp 900w" sizes="(max-width: 760px) 100vw, 380px" alt="" width="900" height="1200" decoding="async"><figcaption>Иллюстрация</figcaption></figure>
+        <div class="klub__text">
+          <h3>Групповые занятия</h3>
+          <p class="klub__who">Тренер групповых – Лариса</p>
+          <p class="klub__for">Йога, пилатес, стретчинг, аэробика, шейпинг – для тех, кому веселее в группе</p>
+          <blockquote>«Лариса...самая лучшая из тренеров групповых занятий!!!»<cite>Лена, 22 марта 2023 · отзыв на Яндекс Картах</cite></blockquote>
+          <div class="klub__say"><span>Скажите по телефону</span><p>«Какие групповые есть вечером и сколько стоит абонемент?»</p></div>
+          <a class="s-btn" href="tel:+74955596607">Позвонить: +7 (495) 559-66-07</a>
+        </div>
+      </div>
+      <div class="klub__panel" role="tabpanel" id="klub-deti" aria-labelledby="klub-t-deti" hidden>
+        <figure class="klub__fig"><img src="assets/aikido.webp" srcset="assets/aikido-480.webp 480w, assets/aikido.webp 900w" sizes="(max-width: 760px) 100vw, 380px" alt="" width="900" height="1200" decoding="async"><figcaption>Иллюстрация</figcaption></figure>
+        <div class="klub__text">
+          <h3>Айкидо и каратэ для детей</h3>
+          <p class="klub__who">Айкидо ведёт Н. С. Ханбеков</p>
+          <p class="klub__for">Детям – секции рядом с домом, родители могут посмотреть первое занятие</p>
+          <blockquote>«…детям очень нравятся занятия, смотрела первое занятие, тренер сам все приемы показывает, смотрит за ребятами, к каждому подходит и поправляет…»<cite>Ольга Дранеева, 6 сентября 2024 · отзыв на Яндекс Картах</cite></blockquote>
+          <div class="klub__say"><span>Скажите по телефону</span><p>«Хочу записать ребёнка на айкидо – в какие дни занятия и с какого возраста?»</p></div>
+          <a class="s-btn" href="tel:+74955596607">Позвонить: +7 (495) 559-66-07</a>
+        </div>
+      </div>
+      <div class="klub__panel" role="tabpanel" id="klub-massazh" aria-labelledby="klub-t-massazh" hidden>
+        <figure class="klub__fig"><img src="assets/massazh.webp" srcset="assets/massazh-480.webp 480w, assets/massazh.webp 900w" sizes="(max-width: 760px) 100vw, 380px" alt="" width="900" height="1200" decoding="async"><figcaption>Иллюстрация</figcaption></figure>
+        <div class="klub__text">
+          <h3>Массаж</h3>
+          <p class="klub__who">Массажист Геннадий Михайлович</p>
+          <p class="klub__for">Если болит спина или нужно восстановиться после зала</p>
+          <blockquote>«Пришла с постоянной болью в спине, ушла отдохнувшая и без болей.»<cite>Анастасия, 23 октября 2023 · отзыв на Яндекс Картах</cite></blockquote>
+          <div class="klub__say"><span>Скажите по телефону</span><p>«Хочу записаться на массаж спины к Геннадию Михайловичу.»</p></div>
+          <a class="s-btn" href="tel:+74955596607">Позвонить: +7 (495) 559-66-07</a>
+        </div>
+      </div>
+      <div class="klub__panel" role="tabpanel" id="klub-basseyn" aria-labelledby="klub-t-basseyn" hidden>
+        <div class="klub__fig klub__fig--waves" aria-hidden="true"><span>Фото бассейна – от клуба</span></div>
+        <div class="klub__text">
+          <h3>Бассейн и сауна</h3>
+          <p class="klub__who">Небольшой бассейн и сауна в клубе</p>
+          <p class="klub__for">Чтобы расслабиться после тренировки</p>
+          
+          <div class="klub__say"><span>Скажите по телефону</span><p>«Работают ли сейчас бассейн и сауна и в какие часы?»</p></div>
+          <a class="s-btn" href="tel:+74955596607">Позвонить: +7 (495) 559-66-07</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s-section s-reveal" id="prices">
+    <header class="s-section__head"><h2>Цены</h2><p>Абонементы и разовые занятия.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Занятия</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Тренажёрный зал<em>разовое и абонемент</em></span></li>
+        <li class="s-board__row"><span class="s-board__name">Персональная тренировка<em>с тренером один на один</em></span></li>
+        <li class="s-board__row"><span class="s-board__name">Групповые занятия<em>йога, пилатес, стретчинг, аэробика</em></span></li>
+        <li class="s-board__row"><span class="s-board__name">Айкидо и каратэ для детей<em>абонемент на месяц</em></span></li>
+        <li class="s-board__row"><span class="s-board__name">Массаж<em>сеанс</em></span></li>
+      </ul>
+    </div></div>
+    <p class="s-askprice"><b>Здесь будут ваши цены.</b> Пришлите прайс абонементов и разовых занятий – добавим его на сайт.</p>
+    
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Как начать</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Выберите, что интересно</h3><p>Зал, группа, секция для ребёнка или массаж – и удобный день.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Позвоните администратору</h3><p>Скажите, что выбрали. Подскажут время, тренера и что взять с собой.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Приходите</h3><p>Вход под козырьком с парусом «Бриз», клуб на втором этаже.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">04</span><h3>Тренер покажет зал</h3><p>С чего начать, какие тренажёры подойдут, как не перегрузиться в первый раз.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/trenazher.webp" alt="Иллюстрация: небольшой тренажёрный зал, тренер рядом с занимающимся" loading="lazy" decoding="async"><figcaption>Иллюстрация · тренажёрный зал</figcaption></figure><figure><img class="" src="assets/gruppa.webp" alt="Иллюстрация: групповое занятие, растяжка" loading="lazy" decoding="async"><figcaption>Иллюстрация · групповые занятия</figcaption></figure><figure><img class="" src="assets/vhod.webp" alt="Вход в клуб «Бриз»: козырёк с парусом и крыльцо" loading="lazy" decoding="async"><figcaption>Вход: козырёк с парусом</figcaption></figure></section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Почему к нам ходят годами</h2></header>
+    <ul class="s-promises">
+      <li><h3>Тренеры, а не пафос</h3><p>Андрей, Эльмира, Лариса – к ним ходят по много лет и пишут о них в отзывах.</p></li>
+      <li><h3>Спокойно и без очередей</h3><p>Народу немного: не ждёте тренажёр и не стесняетесь.</p></li>
+      <li><h3>У дома</h3><p>116-й квартал, 740 м от метро «Жулебино».</p></li>
+      <li><h3>Для всей семьи</h3><p>Взрослым – зал, группы и массаж, детям – айкидо и каратэ.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">4,4</span><span class="s-reviews__stars" style="--r: 4.4" aria-label="рейтинг 4,4 из 5"></span><span class="s-reviews__count">60 отзывов</span><a class="s-reviews__all" href="https://yandex.ru/maps/org/briz/1722094923/reviews/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах</a></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«Долгое время посещаю данный фитнес клуб, очень нравится спокойная обстановка, в зале людей не так много, что очень располагает к себе и нет очередей на тренажеры. Занимаюсь с тренером Андреем, имеет большой опыт в своей сфере и прекрасный…»</blockquote><p class="s-reviews__who">Лиана Тадевосян · 18 октября 2026</p></li>
+      <li><blockquote>«Занималась много лет в этом клубе. Клуб старенький, но уютный. Если важен тренерский состав, а не пафосный вид клуба, то Вам сюда.»</blockquote><p class="s-reviews__who">олеся олеся · 24 ноября 2023</p></li>
+      <li><blockquote>«Фитнес центр очень хороший, тренерский состав замечательный, раздевалки чистые, ходим семьей»</blockquote><p class="s-reviews__who">Вероника А. · 4 ноября 2026</p></li>
+    </ul>
+    <p class="s-note">Отзывы с карточки на Яндекс.Картах, без правок.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Частые вопросы</h2></header>
+    <div class="s-faq"><details><summary>Есть ли занятия для детей?</summary><p>Да, айкидо и каратэ. Расписание и возраст подскажут по телефону.</p></details><details><summary>Можно позаниматься с тренером?</summary><p>Да, персонально. Скажите по телефону, какая цель, – подберём тренера.</p></details><details><summary>Что взять с собой?</summary><p>Форму, чистую сменную обувь, полотенце и воду.</p></details><details><summary>Как найти вход?</summary><p>Ищите козырёк с синим парусом и надписью «Бриз · фитнес клуб». Клуб на втором этаже.</p></details></div>
+  </section>
+
+  <section class="s-section s-final s-reveal" id="contacts">
+    <header class="s-section__head"><h2>Позвоните – и приходите в клуб у дома</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>116-й квартал, к14А, 2 этаж, Люберцы</dd></div>
+        <div><dt>Часы</dt><dd>ежедневно 10:00–22:00</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+74955596607">+7 (495) 559-66-07</a></dd></div>
+      </dl>
+      <div class="s-contacts__actions">
+        <a class="s-btn" href="#widget">Записаться</a>
+        <a class="s-btn s-btn--ghost" href="tel:+74955596607">Позвонить</a>
+        
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Бриз · Люберцы</p><p>Тренажёрный зал, групповые занятия, айкидо для детей, массаж</p></footer>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Записаться</a><a class="s-btn s-btn--ghost" href="tel:+74955596607">Позвонить</a></nav>
+<script src="style.js" defer></script>
+<script>
+(function () {
+  var tabs = [].slice.call(document.querySelectorAll('.klub__tabs [role="tab"]'));
+  function pick(t, focus) {
+    tabs.forEach(function (x) {
+      var on = x === t; x.setAttribute('aria-selected', on ? 'true' : 'false'); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) t.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { pick(t); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
